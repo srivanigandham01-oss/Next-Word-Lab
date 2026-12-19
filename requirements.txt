@@ -1,0 +1,9 @@
+# Core dependencies (instant startup, zero heavy model downloads)
+streamlit>=1.36.0
+pandas>=2.0.0
+
+# Optional dependencies for "Compare with Transformer" (distilgpt2) tab
+# Install manually if you want side-by-side neural LM comparison:
+#   pip install torch transformers
+# torch>=2.0.0
+# transformers>=4.38.0
